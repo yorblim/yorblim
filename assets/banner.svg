@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Jorcaef Rivera — Sistemas e Informática, Backend, Data, Cloud">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1120"/>
+      <stop offset="55%" stop-color="#0C1526"/>
+      <stop offset="100%" stop-color="#0F1A2E"/>
+    </linearGradient>
+
+    <radialGradient id="ridge-glow" cx="76%" cy="38%" r="38%">
+      <stop offset="0%" stop-color="#2B5282" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#193356" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0F1A2E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="facet-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13253E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0A1120" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="facet-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C3557" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0D192B" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B8EC4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#5B8EC4" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4B74A6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#4B74A6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4B74A6" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="300" rx="14" ry="14"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;
+      }
+      .pulse-a {
+        animation: nodePulse 3.8s ease-in-out infinite;
+      }
+      .pulse-b {
+        animation: nodePulse 4.6s ease-in-out 1.1s infinite;
+      }
+      .pulse-c {
+        animation: nodePulse 5.2s ease-in-out 2.2s infinite;
+      }
+      .halo-a {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: haloPulse 3.8s ease-in-out infinite;
+      }
+      .halo-b {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: haloPulse 4.6s ease-in-out 1.1s infinite;
+      }
+      .halo-c {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: haloPulse 5.2s ease-in-out 2.2s infinite;
+      }
+      .cursor {
+        animation: cursorBlink 1.3s steps(2, start) infinite;
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.48; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes haloPulse {
+        0%, 100% { opacity: 0.08; transform: scale(0.78); }
+        50% { opacity: 0.34; transform: scale(1.25); }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 0.85; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base navy gradient -->
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#ridge-glow)"/>
+
+    <!-- Subtle topographic guide lines (right half) -->
+    <g stroke="url(#grid-fade)" stroke-width="1">
+      <line x1="480" y1="84" x2="1200" y2="84"/>
+      <line x1="480" y1="144" x2="1200" y2="144"/>
+      <line x1="480" y1="204" x2="1200" y2="204"/>
+      <line x1="480" y1="264" x2="1200" y2="264"/>
+    </g>
+
+    <!-- Back distant Andean ridge (soft wireframe) -->
+    <g fill="none" stroke="#2D4A6E" stroke-width="0.9" stroke-opacity="0.42">
+      <polyline points="520,288 612,198 708,162 842,96 978,136 1094,86 1210,162"/>
+      <line x1="612" y1="198" x2="668" y2="264"/>
+      <line x1="708" y1="162" x2="732" y2="236"/>
+      <line x1="842" y1="96" x2="808" y2="194"/>
+      <line x1="842" y1="96" x2="886" y2="198"/>
+      <line x1="978" y1="136" x2="960" y2="220"/>
+      <line x1="1094" y1="86" x2="1058" y2="190"/>
+      <line x1="1094" y1="86" x2="1152" y2="210"/>
+    </g>
+
+    <!-- Foreground mountain facets (subtle translucent shading) -->
+    <g>
+      <!-- Left peak cluster -->
+      <polygon points="560,290 672,150 658,236" fill="url(#facet-dark)"/>
+      <polygon points="672,150 742,196 658,236" fill="url(#facet-mid)"/>
+      <polygon points="672,150 792,118 742,196" fill="url(#facet-dark)"/>
+      <!-- Main summit cluster -->
+      <polygon points="792,118 854,194 742,196" fill="url(#facet-mid)"/>
+      <polygon points="792,118 926,56 854,194" fill="url(#facet-dark)"/>
+      <polygon points="926,56 976,174 854,194" fill="url(#facet-mid)"/>
+      <polygon points="926,56 1038,104 976,174" fill="url(#facet-dark)"/>
+      <!-- East crest cluster -->
+      <polygon points="1038,104 1094,198 976,174" fill="url(#facet-mid)"/>
+      <polygon points="1038,104 1142,136 1094,198" fill="url(#facet-dark)"/>
+      <polygon points="1142,136 1212,216 1094,198" fill="url(#facet-mid)"/>
+      <!-- Lower apron facets -->
+      <polygon points="560,290 658,236 726,288" fill="url(#facet-mid)"/>
+      <polygon points="658,236 742,196 814,274" fill="url(#facet-dark)"/>
+      <polygon points="742,196 854,194 814,274" fill="url(#facet-mid)"/>
+      <polygon points="854,194 976,174 934,264" fill="url(#facet-dark)"/>
+      <polygon points="976,174 1094,198 1068,280" fill="url(#facet-mid)"/>
+      <polygon points="1094,198 1212,216 1184,292" fill="url(#facet-dark)"/>
+    </g>
+
+    <!-- Foreground internal wireframe edges -->
+    <g fill="none" stroke="#456F9E" stroke-width="0.95" stroke-opacity="0.58">
+      <!-- Internal diagonals -->
+      <line x1="672" y1="150" x2="658" y2="236"/>
+      <line x1="672" y1="150" x2="742" y2="196"/>
+      <line x1="792" y1="118" x2="742" y2="196"/>
+      <line x1="792" y1="118" x2="854" y2="194"/>
+      <line x1="926" y1="56" x2="854" y2="194"/>
+      <line x1="926" y1="56" x2="976" y2="174"/>
+      <line x1="1038" y1="104" x2="976" y2="174"/>
+      <line x1="1038" y1="104" x2="1094" y2="198"/>
+      <line x1="1142" y1="136" x2="1094" y2="198"/>
+      <!-- Mid contour chain -->
+      <polyline points="560,290 658,236 742,196 854,194 976,174 1094,198 1212,216"/>
+      <!-- Base triangulation -->
+      <line x1="658" y1="236" x2="726" y2="288"/>
+      <line x1="742" y1="196" x2="726" y2="288"/>
+      <line x1="742" y1="196" x2="814" y2="274"/>
+      <line x1="854" y1="194" x2="814" y2="274"/>
+      <line x1="854" y1="194" x2="934" y2="264"/>
+      <line x1="976" y1="174" x2="934" y2="264"/>
+      <line x1="976" y1="174" x2="1068" y2="280"/>
+      <line x1="1094" y1="198" x2="1068" y2="280"/>
+      <line x1="1094" y1="198" x2="1184" y2="292"/>
+      <!-- Faint baseline -->
+      <polyline points="726,288 814,274 934,264 1068,280 1184,292" stroke-opacity="0.34"/>
+    </g>
+
+    <!-- Main summit ridgeline (crisper steel blue) -->
+    <polyline points="560,290 672,150 792,118 926,56 1038,104 1142,136 1212,216"
+              fill="none" stroke="#6E9ACB" stroke-width="1.45" stroke-opacity="0.82" stroke-linejoin="round"/>
+
+    <!-- Static structural vertices -->
+    <g fill="#5B86B8" opacity="0.68">
+      <circle cx="658" cy="236" r="1.8"/>
+      <circle cx="742" cy="196" r="1.8"/>
+      <circle cx="854" cy="194" r="1.8"/>
+      <circle cx="976" cy="174" r="1.8"/>
+      <circle cx="1094" cy="198" r="1.8"/>
+      <circle cx="726" cy="288" r="1.5"/>
+      <circle cx="814" cy="274" r="1.5"/>
+      <circle cx="934" cy="264" r="1.5"/>
+      <circle cx="1068" cy="280" r="1.5"/>
+    </g>
+
+    <!-- Animated subtle pulse nodes (summits & key ridge junctions) -->
+    <g>
+      <!-- P1 -->
+      <circle cx="672" cy="150" r="8" fill="#6E9ACB" class="halo-b"/>
+      <circle cx="672" cy="150" r="2.4" fill="#A6C8EC" class="pulse-b"/>
+      <!-- P2 -->
+      <circle cx="792" cy="118" r="7.5" fill="#6E9ACB" class="halo-c"/>
+      <circle cx="792" cy="118" r="2.4" fill="#A6C8EC" class="pulse-c"/>
+      <!-- P3 (main summit) -->
+      <circle cx="926" cy="56" r="11" fill="#7DA8D6" class="halo-a"/>
+      <circle cx="926" cy="56" r="3" fill="#D2E4F7" class="pulse-a"/>
+      <!-- P4 -->
+      <circle cx="1038" cy="104" r="8" fill="#6E9ACB" class="halo-b"/>
+      <circle cx="1038" cy="104" r="2.5" fill="#A6C8EC" class="pulse-b"/>
+      <!-- P5 -->
+      <circle cx="1142" cy="136" r="7" fill="#6E9ACB" class="halo-c"/>
+      <circle cx="1142" cy="136" r="2.2" fill="#A6C8EC" class="pulse-c"/>
+      <!-- Mid ridge beacon -->
+      <circle cx="854" cy="194" r="6.5" fill="#6E9ACB" class="halo-a"/>
+      <circle cx="854" cy="194" r="2.2" fill="#9DC2E8" class="pulse-a"/>
+    </g>
+
+    <!-- Subtle coordinate caption in bottom right -->
+    <text x="1152" y="276" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.2" fill="#6483A8" opacity="0.62">
+      13°31'S · 71°58'W · CUSCO
+    </text>
+
+    <!-- Left typography block -->
+    <g transform="translate(72, 0)">
+      <!-- Terminal prompt -->
+      <text x="0" y="102" class="mono" font-size="15.5" letter-spacing="0.3">
+        <tspan fill="#6E9ACB">yorblim@cusco</tspan><tspan fill="#4E627C">:~$</tspan><tspan fill="#C9D7E8"> whoami</tspan><tspan class="cursor" fill="#6E9ACB" dx="4">▌</tspan>
+      </text>
+
+      <!-- Main name -->
+      <text x="0" y="168" class="sans" font-size="54" font-weight="700" letter-spacing="-0.8" fill="#F4F7FB">
+        Jorcaef Rivera
+      </text>
+
+      <!-- Minimal accent hairline -->
+      <rect x="0" y="188" width="120" height="2" rx="1" fill="url(#accent-line)"/>
+
+      <!-- Subtitle -->
+      <text x="0" y="220" class="sans" font-size="18.5" font-weight="400" letter-spacing="0.2" fill="#A3B4C9">
+        Sistemas e Informática · Backend · Data · Cloud
+      </text>
+    </g>
+
+    <!-- Hairline inner border -->
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" ry="13.5" fill="none" stroke="#1E314F" stroke-width="1"/>
+  </g>
+</svg>
