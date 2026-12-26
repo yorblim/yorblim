@@ -4,7 +4,7 @@
 
 ```text
 $ neofetch --profile
---------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
 Nombre      : Jorcaef Vicente Rivera Cusihuaman
 Formación   : Egresado de Ingeniería de Sistemas e Informática — Universidad Continental (2021–2026)
 Ubicación   : Cusco, Perú (Disponible remoto / presencial)
@@ -23,11 +23,12 @@ Enfoque     : Backend, Automatización, Business Intelligence & Cloud
 
 ## Proyectos destacados
 
-| Proyecto | Arquitectura / Impacto | Stack | Repositorio |
-| :--- | :--- | :--- | :--- |
-| [**QhatuyCloud**](https://github.com/NinaContinental/QhatuyCloud-microservicio) | Plataforma de microservicios orientada a eventos (SNS/SQS/S3) con Docker, Kubernetes y PostgreSQL. | Docker · Kubernetes · PostgreSQL · AWS (SNS/SQS/S3) | [Ver repo →](https://github.com/NinaContinental/QhatuyCloud-microservicio) |
-| **Dashboard BI Cariluis Artesanías** | Consolidación de inventario y ventas bajo arquitectura Medallón y modelo estrella en Power BI. | Power BI · Arquitectura Medallón · Modelo estrella | — |
-| [**Agente conversacional Texeira Travel Tour**](https://github.com/yorblim/chat-bot) | Chatbot multicanal con Python, FastAPI y RAG híbrido desplegado en Cloud Run. | Python · FastAPI · RAG híbrido · Google Cloud Run | [Ver repo →](https://github.com/yorblim/chat-bot) |
+| Proyecto | Arquitectura / Impacto | Stack |
+| :--- | :--- | :--- |
+| [**QhatuyCloud**](https://github.com/NinaContinental/QhatuyCloud-microservicio)<br><sub>[Ver repo →](https://github.com/NinaContinental/QhatuyCloud-microservicio)</sub> | Plataforma de microservicios orientada a eventos (SNS/SQS/S3) con Docker, Kubernetes y PostgreSQL. | Docker · Kubernetes · PostgreSQL · AWS (SNS/SQS/S3) |
+| **Dashboard BI Cariluis Artesanías** | Consolidación de inventario y ventas bajo arquitectura Medallón y modelo estrella en Power BI. | Power BI · Arquitectura Medallón · Modelo estrella |
+| [**Agente conversacional Texeira Travel Tour**](https://github.com/yorblim/chat-bot-texeira)<br><sub>[Ver repo →](https://github.com/yorblim/chat-bot-texeira)</sub> | Chatbot multicanal con Python, FastAPI y RAG híbrido desplegado en Cloud Run. | Python · FastAPI · RAG híbrido · Google Cloud Run |
+| [**Gestor Huaskar**](https://github.com/yorblim/TP2-Grupo-Gestor-Huaskar)<br><sub>[Ver repo →](https://github.com/yorblim/TP2-Grupo-Gestor-Huaskar)</sub> | Sistema de gestión para minimarket con roles (administrador, cajero y almacén) y despliegue en Docker. | TypeScript · Express · Prisma · PostgreSQL · React · Docker |
 
 ---
 
